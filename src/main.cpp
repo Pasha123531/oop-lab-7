@@ -1,9 +1,11 @@
 #include <iostream>
 #include <string>
+#include <windows.h>
 #include "SinglyLinkedList.h"
 #include "DoublyLinkedList.h"
 
 int main() {
+    SetConsoleOutputCP(65001);
     try {
         std::cout << "--- Однозв'язний список (Singly Linked List) ---" << std::endl;
         SinglyLinkedList<int> sList;
